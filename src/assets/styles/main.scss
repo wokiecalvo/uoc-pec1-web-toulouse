@@ -15,6 +15,14 @@
 
  @use "layouts/home";
 
+
+/**
+ * Import components
+ * It's a best practice to use a different partial for each component
+ */
+ @use "components/collapsible";
+ @use "components/footer";@use "components/navbar";
+
 /**
  * Do NOT include anything else in this file!
  */

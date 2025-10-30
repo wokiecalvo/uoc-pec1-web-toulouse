@@ -5,22 +5,88 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width">
     <link rel="stylesheet" type="text/css" href="./assets/styles/main.scss"><!-- do not remove this line! -->
-    <title>UOC Boilerplate</title>
+    <title>Visit Toulouse</title>
   </head>
   <body>
-    <div class="uoc-container">
-      <picture>
-        <source srcset="./assets/images/logo.png?as=webp&width=350" type="image/webp" />
-        <img src="./assets/images/logo.png?width=350" alt="Universitat Oberta de Catalunya" class="uoc-logo" />
-      </picture>
-      <h1 class="uoc-title">Hello, UOC!</h1>
-      <p>
-        This is a starter template for the Advanced HTML and CSS Tools courses
-        from the Master's Program in Multimedia Applications and the Master's
-        Program in Web App and Website Development at the Universitat Oberta de
-        Catalunya.
-      </p>
-    </div>
+    <header>
+        <include src="./views/navbar.html"></include>
+    </header>
+
+    <main>
+        <!-- GENERAL INFO -->
+        <div class="collapsible-container">
+          <div class="image" data-toggle>
+            <img src="./assets/images/visit.jpg" alt="Ejemplo">
+            <h2 class="image-title bbh-sans-bogle-regular">
+              <i class="fa-solid fa-map-marker-alt"></i>
+              Visit Toulouse
+            </h2>
+          </div>
+          <div class="text" id="textSection">
+            <div class="text-content">
+              <h3>Visita Toulouse</h3>
+              <p>
+                Toulouse, llamada “La Ciudad Rosa” por el color de sus edificios, es una de las ciudades más encantadoras del sur de Francia. A orillas del río Garona, mezcla historia, cultura y modernidad. Con monumentos como el Capitolio y la Basílica de Saint-Sernin, además de un destacado sector aeronáutico y espacial, ofrece un ambiente acogedor, dinámico y lleno de vida.
+              </p>
+            </div>
+          </div>
+        </div> 
+
+                <!-- CULTURE -->
+        <div class="collapsible-container">
+          <div class="image" data-toggle>
+            <img src="./assets/images/espace.jpg" alt="Ejemplo">
+            <h2 class="image-title bbh-sans-bogle-regular">
+              <i class="fa-solid fa-landmark"></i>
+              Cultura & Museos
+            </h2>
+          </div>
+          <div class="text" id="textSection">
+            <div class="text-content">
+              <h3>Cultura y Museos</h3>
+              <p>
+              Toulouse es una ciudad vibrante y cultural, donde la historia y la curiosidad se viven a cada paso. Sus museos reflejan esta riqueza: desde el Museo de los Agustinos, con arte medieval y renacentista, hasta la Cité de l’Espace, que invita a explorar el universo a través de experiencias interactivas. También destaca el Muséum de Toulouse, dedicado a las ciencias naturales y a la biodiversidad, ideal para descubrir el mundo que nos rodea. Con festivales, teatros y una intensa vida artística, Toulouse ofrece una experiencia cultural diversa y estimulante.
+              </p>
+            </div>
+          </div>
+        </div> 
+                <!-- WALKS -->
+        <div class="collapsible-container">
+          <div class="image" data-toggle>
+            <img src="./assets/images/walks.jpg" alt="Ejemplo">
+            <h2 class="image-title bbh-sans-bogle-regular">
+              <i class="fa-solid fa-person-walking"></i>
+              Paseos
+            </h2>
+          </div>
+          <div class="text" id="textSection">
+            <div class="text-content">
+              <h3>Paseos</h3>
+              <p>
+Toulouse es ideal para disfrutarla a pie, con rincones pintorescos que invitan a pasear sin prisa. El histórico Canal du Midi, rodeado de árboles y senderos tranquilos, ofrece un recorrido perfecto para caminar o ir en bicicleta junto al agua. En el centro, sus calles peatonales y plazas llenas de vida –como la Place du Capitole o la Place Saint-Georges– permiten descubrir cafés, tiendas y arquitectura con encanto. Entre orillas del Garona, parques y callejuelas, cada paseo revela la belleza relajada y acogedora de la ciudad.
+              </p>
+            </div>
+          </div>
+        </div> 
+                <!-- FOoD -->
+        <div class="collapsible-container">
+          <div class="image" data-toggle>
+            <img src="./assets/images/wine.jpg" alt="Ejemplo">
+            <h2 class="image-title bbh-sans-bogle-regular">
+              <i class="fa-solid fa-utensils"></i>
+              Gastronomía
+            </h2>
+          </div>
+          <div class="text" id="textSection">
+            <div class="text-content">
+              <h3>Gastronomía</h3>
+              <p>
+               La gastronomía de Toulouse combina tradición, sabor y convivialidad. El plato más emblemático es el cassoulet, un sabroso guiso de alubias con confit de pato y carne, perfecto para disfrutar en una cena típica. Los mercados, como Victor Hugo o Carmes, permiten descubrir productos locales: foie gras, embutidos, quesos y dulces regionales. Para acompañar, los vinos del sudoeste y la cerveza artesanal local ofrecen opciones llenas de carácter. Comer en Toulouse es una experiencia cálida y auténtica que refleja el alma del sur de Francia.
+              </p>
+            </div>
+          </div>
+        </div> 
+    </main>
     <include src="./views/footer.html"></include>
     <script type="module" src="./assets/scripts/main.js"></script><!-- do not remove this line! -->
   </body>

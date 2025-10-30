@@ -1,0 +1,11 @@
+{
+ "extends": [
+    "stylelint-config-recommended-scss",
+    "stylelint-config-recess-order"
+ ],
+ "rules": {
+    "color-hex-case": "lower",
+    "string-quotes": "double",
+    "color-no-invalid-hex": true
+ }
+}

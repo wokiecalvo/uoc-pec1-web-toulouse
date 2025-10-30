@@ -9,8 +9,11 @@
 /**
  * Write any other JavaScript below
  */
+import { setupNavbarDropdown } from './navbar.js';
+import './collapsible.js';
+import "@fortawesome/fontawesome-free/css/all.min.css";
 
-+( function() {
-  const university = "UOC";
-  console.log(`Hello, ${university}!`);
-} )();
+document.addEventListener('DOMContentLoaded', () => {
+  setupNavbarDropdown();
+});
+
